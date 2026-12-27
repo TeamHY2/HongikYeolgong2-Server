@@ -20,7 +20,7 @@ jobs:
 
       - name: Build Spring Boot (without test)
         run: |
-          echo ${{ secrets.APPLICATION_PROD_V3 }} | base64 --decode > ./src/main/resources/application-prod-v2.yml
+          echo ${{ secrets.APPLICATION_PROD_V3 }} | base64 --decode > ./src/main/resources/application-prod-v3.yml
           echo ${{ secrets.APPLICATION_OAUTH }} | base64 --decode > ./src/main/resources/application-oauth.yml
           echo ${{ secrets.OLD_APPLE_KEY_ID }} | base64 --decode > ${{ secrets.OLD_APPLE_KEY_PATH }}
           echo ${{ secrets.NEW_APPLE_KEY_ID }} | base64 --decode > ${{ secrets.NEW_APPLE_KEY_PATH }}
